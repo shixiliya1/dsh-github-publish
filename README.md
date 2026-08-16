@@ -126,10 +126,9 @@ dsh --patch test/probe/probe.yml --profile web --port 46001
 - [x] 3 个工具注册成功，schema 校验通过
 - [x] `github_browser_connect` 完整管线：启动 Edge → CDP 连接 → 导航 github.com → 登录检测 → 注销 github.com service worker
 - [x] **真实发布（浏览器会话，用户 shixiliya1）**：
-  - gist（secret）：https://gist.github.com/shixiliya1/465eec6538b731fb7265311eebcbb1dc ✓
-  - gist（secret）：https://gist.github.com/shixiliya1/b580f009835ebb8412aaf466494f28a3 ✓
-  - repo（private + README）：https://github.com/shixiliya1/dsh-publish-acceptance ✓
-  - 修复后连测：repo ×2（dsh-fix-verify、dsh-fix-stability-2）+ gist ×1，全部成功
+  - gist（secret）×2 ✓（测试产物已清理）
+  - repo（private + README）×1 ✓（测试产物已清理）
+  - 修复后连测：repo ×2（dsh-fix-verify、dsh-fix-stability-2）+ gist ×1，全部成功（测试产物已清理）
 - [x] 已存在仓库名 → 前置检查快速失败（不提交表单）
 - [x] CDP open/close 竞态：close 后 open 立即 reject（334ms，不挂 20s 超时）
 - [ ] file 模式（token）：需要 GITHUB_TOKEN，尚未实测
