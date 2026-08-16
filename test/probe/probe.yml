@@ -1,0 +1,4 @@
+# 探针 overlay：仅用于测试实例验证插件加载
+- insert:
+    - id: tool-list-probe
+      name: file:///C:/Users/xili/Documents/New%20project%2011/dsh-github-publish/test/probe/index.js

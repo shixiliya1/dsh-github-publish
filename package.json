@@ -1,0 +1,41 @@
+{
+  "name": "dsh-github-publish",
+  "version": "0.1.0",
+  "description": "让 DeepSeek Harness 通过浏览器会话（CDP）发布内容到 GitHub：创建仓库 / gist / 提交文件",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "smoke": "node test/smoke.mjs",
+    "test": "node test/smoke.mjs && node test/cdp-close-race.mjs",
+    "connect": "node test/connect.mjs"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "github",
+    "browser",
+    "cdp"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shixiliya1/dsh-github-publish.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shixiliya1/dsh-github-publish/issues"
+  },
+  "homepage": "https://github.com/shixiliya1/dsh-github-publish#readme",
+  "license": "MIT",
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6"
+  }
+}

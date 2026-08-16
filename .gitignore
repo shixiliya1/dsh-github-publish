@@ -1,0 +1,11 @@
+# --- 系统杂项 ---
+*.log
+.DS_Store
+Thumbs.db
+
+# --- 发布产物（node_modules 有意保留：测试前置依赖已 vendor，clone 即测） ---
+*.tgz
+.release-staging/
+
+# --- 测试痕迹（不提交临时产物，但保留 node_modules） ---
+smoke-out.txt
