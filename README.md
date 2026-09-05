@@ -10,6 +10,16 @@
 
 零外部依赖：CDP 客户端只用 Node 内置的 `WebSocket` / `fetch` / `child_process`。
 
+## DSH 0.1.3 Alpha
+
+本仓库的 `v0.2.0` 发布包面向官方 `dsh-v0.1.3-alpha.1` 源码构建。该 alpha 尚未发布到 npm，因此请先在官方源码 tag 目录完成 `pnpm install`，再安装预构建包：
+
+```powershell
+pnpm dsh plugin --profile web add https://github.com/shixiliya1/dsh-github-publish/releases/download/v0.2.0/dsh-github-publish-0.2.0.tgz
+```
+
+包内含标准 `cordis.patch.yml`，不再需要手动修改 profile 补丁层。源码安装可固定到 `github:shixiliya1/dsh-github-publish#v0.2.0`；由于 alpha 内部包不在 npm，优先使用上面的预构建发布包。
+
 ## 工作原理
 
 1. **连接浏览器**：CDP 探测本地调试端口（9222-9224）；找不到就自动启动 Edge/Chrome，
@@ -151,8 +161,8 @@ dsh --patch test/probe/probe.yml --profile web --port 46001
 ## 发布
 
 ```bash
-npm pack   # 生成 dsh-github-publish-0.1.0.tgz（含 lib/）
-git tag -a v0.1.0 -m "v0.1.0"
-git push origin v0.1.0
-gh release create v0.1.0 .\dsh-github-publish-0.1.0.tgz --verify-tag --title "dsh-github-publish v0.1.0" --generate-notes
+npm pack   # 生成 dsh-github-publish-0.2.0.tgz（含 lib/）
+git tag -a v0.2.0 -m "v0.2.0"
+git push origin v0.2.0
+gh release create v0.2.0 .\dsh-github-publish-0.2.0.tgz --verify-tag --title "dsh-github-publish v0.2.0" --generate-notes
 ```
