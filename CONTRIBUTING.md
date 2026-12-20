@@ -50,4 +50,4 @@ Run the browser-dependent tests before submitting changes to CDP handling, form 
 
 Explain what changed, why it changed, how it was verified, and any GitHub page-structure assumptions the change relies on (GitHub's web UI changes frequently; note the page state you tested against). Include screenshots for UI-visible behavior and note any documentation still required.
 
-By contributing, you agree that your contribution is licensed under the repository's [MIT License](LICENSE). Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+By contributing, you agree that your contribution is licensed under the repository's [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Follow the [Code of Conduct](CODE_OF_CONDUCT.md).

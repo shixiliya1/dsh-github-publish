@@ -41,7 +41,7 @@
     "url": "https://github.com/shixiliya1/dsh-github-publish/issues"
   },
   "homepage": "https://github.com/shixiliya1/dsh-github-publish#readme",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.2",
     "@deepseek-ai/dsh-tools": ">=0.1.3-alpha.1 <0.2.0"

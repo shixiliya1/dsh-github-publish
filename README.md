@@ -1,5 +1,7 @@
 # dsh-github-publish
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 让 DeepSeek Harness 通过**浏览器会话**发布内容到 GitHub 的插件。
 
 - `github_browser_connect`：通过 Chrome DevTools 协议（CDP）连接浏览器（自动探测 9222-9224，未发现时自动启动 Edge/Chrome 专用实例），确认 GitHub 登录状态
@@ -154,9 +156,9 @@ dsh --patch test/probe/probe.yml --profile web --port 46001
 
 ## 许可证
 
-[MIT License](LICENSE)。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
 
-贡献即表示你同意以本仓库的 [MIT License](LICENSE) 许可你的贡献；参与讨论请遵守 [Code of Conduct](CODE_OF_CONDUCT.md)。
+贡献即表示你同意以本仓库的 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 许可你的贡献；参与讨论请遵守 [Code of Conduct](CODE_OF_CONDUCT.md)。
 
 ## 发布
 
